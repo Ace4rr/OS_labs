@@ -1,0 +1,11 @@
+=== prog1 ===
+PID: 77155
+Derivative = -1.000047
+-10 -2 0 1 5 5
+=== prog2 ===
+PID: 77159
+Derivative = -1.000047
+-10 -2 0 1 5 5
+Loaded ./libimpl2.dylib
+Derivative = -1.000046
+-10 -2 0 1 5 5

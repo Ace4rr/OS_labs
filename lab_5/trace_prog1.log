@@ -1,0 +1,47 @@
+dtrace: system integrity protection is on, some features will not be available
+	PID/THRD  SYSCALL(args) 		 = return
+PID: 77180
+Derivative = -1.000047
+-10 -2 0 1 5 5
+dtrace: error on enabled probe ID 1702 (ID 961: syscall::read_nocancel:return): invalid kernel access in action #13 at DIF offset 68
+dtrace: error on enabled probe ID 1702 (ID 961: syscall::read_nocancel:return): invalid kernel access in action #13 at DIF offset 68
+dtrace: error on enabled probe ID 1700 (ID 963: syscall::write_nocancel:return): invalid kernel access in action #13 at DIF offset 68
+77180/0x2f267a:  fork()		 = 0 0
+77180/0x2f267a:  access("/AppleInternal/XBS/.isChrooted\0", 0x0, 0x0)		 = -1 2
+77180/0x2f267a:  bsdthread_register(0x7FF8158F2F5C, 0x7FF8158F2F48, 0x2000)		 = 1073742303 0
+77180/0x2f267a:  shm_open(0x7FF8157C0F5D, 0x0, 0x157BF78A)		 = 3 0
+77180/0x2f267a:  fstat64(0x3, 0x7FF7BBA571F0, 0x0)		 = 0 0
+77180/0x2f267a:  mmap(0x0, 0x2000, 0x1, 0x40001, 0x3, 0x0)		 = 0x1045B9000 0
+77180/0x2f267a:  close(0x3)		 = 0 0
+77180/0x2f267a:  ioctl(0x2, 0x4004667A, 0x7FF7BBA572A4)		 = -1 25
+77180/0x2f267a:  ioctl(0x2, 0x40487413, 0x7FF7BBA572A8)		 = -1 25
+77180/0x2f267a:  mprotect(0x1045CC000, 0x1000, 0x0)		 = 0 0
+77180/0x2f267a:  mprotect(0x1045D1000, 0x1000, 0x0)		 = 0 0
+77180/0x2f267a:  mprotect(0x1045D2000, 0x1000, 0x0)		 = 0 0
+77180/0x2f267a:  mprotect(0x1045D7000, 0x1000, 0x0)		 = 0 0
+77180/0x2f267a:  mprotect(0x1045BB000, 0x90, 0x1)		 = 0 0
+77180/0x2f267a:  mprotect(0x1045BB000, 0x90, 0x3)		 = 0 0
+77180/0x2f267a:  mprotect(0x1045BB000, 0x90, 0x1)		 = 0 0
+77180/0x2f267a:  mprotect(0x1045D8000, 0x1000, 0x1)		 = 0 0
+77180/0x2f267a:  mprotect(0x1045D9000, 0x90, 0x1)		 = 0 0
+77180/0x2f267a:  mprotect(0x1045D9000, 0x90, 0x3)		 = 0 0
+77180/0x2f267a:  mprotect(0x1045D9000, 0x90, 0x1)		 = 0 0
+77180/0x2f267a:  mprotect(0x1045BB000, 0x90, 0x3)		 = 0 0
+77180/0x2f267a:  mprotect(0x1045BB000, 0x90, 0x1)		 = 0 0
+77180/0x2f267a:  mprotect(0x1045D8000, 0x1000, 0x3)		 = 0 0
+77180/0x2f267a:  mprotect(0x1045D8000, 0x1000, 0x1)		 = 0 0
+77180/0x2f267a:  issetugid(0x0, 0x0, 0x0)		 = 0 0
+77180/0x2f267a:  getentropy(0x7FF7BBA57180, 0x20, 0x0)		 = 0 0
+77180/0x2f267a:  getentropy(0x7FF7BBA571E0, 0x40, 0x0)		 = 0 0
+77180/0x2f267a:  getpid(0x0, 0x0, 0x0)		 = 77180 0
+77180/0x2f267a:  stat64("/AppleInternal\0", 0x7FF7BBA577C0, 0x0)		 = -1 2
+77180/0x2f267a:  csops_audittoken(0x12D7C, 0x10, 0x7FF7BBA57300)		 = -1 22
+77180/0x2f267a:  proc_info(0x2, 0x12D7C, 0xD)		 = 64 0
+77180/0x2f267a:  csops_audittoken(0x12D7C, 0x10, 0x7FF7BBA573D0)		 = -1 22
+77180/0x2f267a:  sysctlbyname(kern.osvariant_status, 0x15, 0x7FF7BBA57808, 0x7FF7BBA57810, 0x0)		 = 0 0
+77180/0x2f267a:  csops(0x12D7C, 0x0, 0x7FF7BBA57844)		 = 0 0
+77180/0x2f267a:  mprotect(0x1044B7000, 0x100000, 0x1)		 = 0 0
+77180/0x2f267a:  getrlimit(0x1008, 0x7FF7BBA58250, 0x0)		 = 0 0
+77180/0x2f267a:  fstat64(0x1, 0x7FF7BBA58238, 0x0)		 = 0 0
+77180/0x2f267a:  fstat64(0x0, 0x7FF7BBA583C8, 0x0)		 = 0 0
+
