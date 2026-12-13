@@ -3,6 +3,8 @@
 *.o
 *.dylib
 *.so
+lab_1/lab1
+lab_1/lab_routed.txt
 lab_2/parent
 lab_2/child
 lab_3/lab3
