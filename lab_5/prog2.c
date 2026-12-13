@@ -11,7 +11,7 @@ typedef int *(*sort_fn)(int *);
 
 static int load_lib(const char *path, void **handle, deriv_fn *deriv, sort_fn *sort) {
     if (*handle) {
-        dlclose(*handle);
+        if (dlclose(*handle) != 0) fprintf(stderr, "dlclose: %s\n", dlerror());
         *handle = NULL;
     }
     void *h = dlopen(path, RTLD_LAZY);
@@ -132,6 +132,6 @@ int main(void) {
             printf("Commands: 0 | 1 A deltaX | 2 a1 a2 ...\n");
         }
     }
-    if (handle) dlclose(handle);
+    if (handle && dlclose(handle) != 0) fprintf(stderr, "dlclose: %s\n", dlerror());
     return 0;
 }

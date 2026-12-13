@@ -1,0 +1,15 @@
+.DS_Store
+.vscode/
+*.o
+*.dylib
+*.so
+lab_2/parent
+lab_2/child
+lab_3/lab3
+lab_4/parent
+lab_4/child
+lab_4/data.bin
+lab_5/prog1
+lab_5/prog2
+lab_6_8/controller
+lab_6_8/worker
